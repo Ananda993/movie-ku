@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie List - OMDb</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-nav">
+            <h1>MOVIE-ME</h1>
+        </div>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search movies...">
+            <button id="searchBtn"><span class="material-icons">search</span></button>
+        </div>
+    </header>
+    <main>
+    <h2 class="section-title" id="sectionTitle">2025 Releases</h2>
+        <div class="row">
+            <button class="nav-btn left" id="scrollLeft" aria-label="Scroll left"><span class="material-icons">chevron_left</span></button>
+            <section id="movies" class="movie-carousel" tabindex="0" aria-label="Movies list"></section>
+            <button class="nav-btn right" id="scrollRight" aria-label="Scroll right"><span class="material-icons">chevron_right</span></button>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 MovieMe | Powered by OMDb API</p>
+    </footer>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <script src="app.js"></script>
+</body>
+</html>
